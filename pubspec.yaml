@@ -1,5 +1,5 @@
-name: smart_attendance
-description: "A Smart Attendance Tracking System Flutter application."
+name: rollog
+description: "Rollog - A Smart Attendance Tracking System application."
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -17,12 +17,39 @@ dependencies:
   gap: ^3.0.1
   smooth_page_indicator: ^1.2.0+1
   phosphor_flutter: ^2.1.0
+  flutter_riverpod: ^2.5.1
+  mobile_scanner: ^5.1.1
+  geolocator: ^12.0.0
+  network_info_plus: ^6.0.0
+  url_launcher: ^6.3.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^5.0.0
+  riverpod_generator: ^2.4.0
+  build_runner: ^2.4.9
+  custom_lint: ^0.6.4
+  riverpod_lint: ^2.3.10
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.0
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/rollog-icon-on-light.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#F8FAFC"
+  adaptive_icon_foreground: "assets/rollog-icon-on-light.png"
+
+flutter_native_splash:
+  color: "#F8FAFC"
+  image: "assets/rollog-icon-on-light.png"
+  android: true
+  ios: true
+  fullscreen: true
 
 flutter:
   uses-material-design: true
   assets:
+    - assets/
